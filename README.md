@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-you can call me Praki, and I specialize in the field of integrations (focusing on Boomi, Workato, and MuleSoft).
+you can call me Praki, and I specialize in the field of iPaaS integrations (focusing on Boomi, Workato, and MuleSoft).
 <!--
 **prakhar-krishna/prakhar-krishna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
